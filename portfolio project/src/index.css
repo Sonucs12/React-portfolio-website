@@ -2,6 +2,13 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+ul {
+  list-style-type: disc; 
+}
+
+ul li::marker {
+  color: purple;
+}
 
 body {
   font-family: "Poppins", sans-serif;

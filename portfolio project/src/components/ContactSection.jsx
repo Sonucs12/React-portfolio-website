@@ -8,13 +8,13 @@ function ContactSection({ heading }) {
   return (
     <section
       id="contact"
-      className="rounded-t-[50px] pt-8 md:pr-8 transition-all duration-500 bg-purple-600 dark:bg-gray-900 shadow-[0_-10px_30px_rgba(0,0,0,0.3)] dark:shadow-[0_-10px_30px_rgba(255,255,255,0.1)]"
+      className="rounded-t-[50px] pt-8 md:pr-8 transition-all duration-500 bg-purple-600 dark:bg-gray-900"
     >
       <div className="pl-8">
         <SectionHeader heading={heading} className="text-white" />
       </div>
       <div className="mt-10 flex justify-center flex-col md:flex-row gap-y-10">
-        <div className="h-[500px] flex items-center justify-center rounded-tr-[200px] dark:bg-black bg-purple-700 md:w-[60%] overflow-hidden py-5">
+        <div className="h-[500px] flex items-center justify-center rounded-tr-[200px] bg-black md:w-[60%] overflow-hidden py-5">
           <ContactForm />
         </div>
         <div className="md:w-[40%] flex items-center justify-center flex-col gap-5">
