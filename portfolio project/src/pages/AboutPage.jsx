@@ -84,7 +84,7 @@ function AboutPage() {
 
         <motion.h2
           variants={fadeInVariant}
-          className="mt-6 md:text-base text-sm md:text-2xl font-bold text-gray-900 dark:text-white"
+          className="mt-6 text-sm md:text-2xl font-bold text-gray-900 dark:text-white"
         >
           What I Do:
         </motion.h2>
@@ -130,9 +130,9 @@ function AboutPage() {
             href="https://youtube.com/@codingsuno-g4l?sub_confirmation=1"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 bg-red-600 hover:bg-red-700 text-white font-bold py-2 md:py-3 px-4 md:px-6 text-sm md:text-lg rounded-full shadow-lg transition duration-300"
+            className="mt-4 bg-red-600 hover:bg-red-700 hover:scale-105 text-white font-bold py-2 md:py-3 px-4 md:px-6 text-sm md:text-lg rounded-full shadow-lg transition duration-300"
           >
-            🔴 Subscribe Now
+            Subscribe Now
           </a>
         </motion.div>
       </motion.div>
