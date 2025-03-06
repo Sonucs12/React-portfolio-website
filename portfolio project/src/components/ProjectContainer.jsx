@@ -10,20 +10,20 @@ const ProjectContainer = ({ project }) => {
         </p>
       </div>
 
-      <div className="w-full h-35 rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-700 shadow-md mt-3 transition duration-300 hover:shadow-lg">
+      <div className="w-full h-35 aspect-[2/1] rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-700 shadow-md mt-3 transition duration-300 hover:shadow-lg">
         <img
           src={project.projectImg}
           alt={project.projectName}
-          className="w-full aspect-[16/9] object-cover hover:scale-[1.02] transition duration-300"
+          className="w-full h-full  object-cover hover:scale-[1.02] transition duration-300"
         />
       </div>
-      <div className="flex flex-col space-y-3">
+      <div className="flex flex-col gap-5">
         <div className="flex justify-between mt-3 space-x-2">
           <a
             href={project.codeLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-1/2 text-xs bg-gray-200 dark:bg-gray-800 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-700 py-2 px-3 rounded-lg transition duration-200 text-center"
+            className="w-1/2 text-xs bg-gray-200 dark:bg-black border dark:border-gray-700 border-gray-400 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-700 py-2 px-3 rounded-lg transition duration-600 text-center"
           >
             Code
           </a>
@@ -31,7 +31,7 @@ const ProjectContainer = ({ project }) => {
             href={project.viewLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-1/2 text-xs bg-gray-200 dark:bg-gray-800 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-700 py-2 px-3 rounded-lg transition duration-200 text-center"
+            className="w-1/2 text-xs bg-gray-200 dark:bg-black border  dark:border-gray-700 border-gray-400 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-700 py-2 px-3 rounded-lg transition duration-600 text-center"
           >
             View Project
           </a>

@@ -24,7 +24,7 @@ const ThemeSwitcher = () => {
   }, [theme]);
 
   return (
-    <div className="flex dark:bg-gray-800 md:p-2 p-1 transition-all duration-500 rounded-full text-gray-950 bg-gray-300 dark:text-white border dark:border-gray-500">
+    <div className="flex dark:bg-gray-800  p-1 transition-all duration-500 rounded-full text-gray-950 bg-gray-300 dark:text-white border dark:border-gray-500">
       <button
         onClick={() => setTheme("system")}
         className={`cursor-pointer p-2 rounded-full md:text-sm text-xs ${theme === "system" ? "bg-white dark:bg-gray-700" : ""}`}
