@@ -23,7 +23,7 @@ const ProjectContainer = ({ project }) => {
             href={project.codeLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-1/2 text-xs bg-gray-200 dark:bg-black border dark:border-gray-700 border-gray-400 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-800 py-2 px-3 rounded-lg transition duration-600 text-center"
+            className="w-1/2 text-xs bg-gray-200 dark:bg-black border dark:border-gray-700 border-gray-400 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-800 text-gray-800 py-2 px-3 rounded-lg transition duration-600 text-center"
           >
             Code
           </a>
@@ -31,7 +31,7 @@ const ProjectContainer = ({ project }) => {
             href={project.viewLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-1/2 text-xs bg-gray-200 dark:bg-black border  dark:border-gray-700 border-gray-400 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-800 py-2 px-3 rounded-lg transition duration-600 text-center"
+            className="w-1/2 text-xs bg-gray-200 dark:bg-black border  dark:border-gray-700 border-gray-400 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-800 text-gray-800 py-2 px-3 rounded-lg transition duration-600 text-center"
           >
             View Project
           </a>
@@ -41,7 +41,7 @@ const ProjectContainer = ({ project }) => {
           {project.technologies.map((tech, index) => (
             <span
               key={index}
-              className="flex items-center bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 py-1.5 px-3 rounded-lg text-[11px] mr-2 mb-2 shadow-sm transition duration-300 hover:shadow-md"
+              className="flex items-center bg-gray-200 dark:bg-black text-gray-800 dark:text-gray-200 py-1.5 px-3 rounded-lg text-[11px] mr-2 mb-1 shadow-sm transition duration-300 hover:shadow-lg border  dark:border-gray-700 border-gray-400 "
             >
               <tech.icon
                 className="mr-1 text-xs"

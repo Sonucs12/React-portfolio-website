@@ -30,7 +30,7 @@ function ContactSection({ heading }) {
           <div className="space-y-2 mt-8">
             <MotionWrapper>
               <div className="flex items-center space-x-3">
-                <IoMdMail className="text-white/80  dark:text-purple-400 w-6 h-6" />
+                <IoMdMail className="text-white/80  dark:text-purple-600 w-6 h-6" />
                 <p className="text-white text-sm md:text-md">
                   onlysonuk2@gmail.com
                 </p>
@@ -38,7 +38,7 @@ function ContactSection({ heading }) {
             </MotionWrapper>
             <MotionWrapper>
               <div className="flex items-center space-x-3">
-                <FaMapMarkerAlt className="text-white/80 dark:text-purple-400 w-6 h-6" />
+                <FaMapMarkerAlt className="text-white/80 dark:text-purple-600 w-6 h-6" />
                 <p className="text-white text-sm md:text-md">Bihar, India</p>
               </div>
             </MotionWrapper>

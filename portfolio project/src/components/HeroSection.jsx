@@ -1,6 +1,7 @@
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { motion } from "framer-motion";
 import SocialsIcons from "./SocialsIcons";
+import { Link } from "react-scroll";
 
 function HeroSection() {
   const heroicons = [
@@ -43,12 +44,22 @@ function HeroSection() {
           <SocialsIcons icons={heroicons} />
 
           <div className="flex space-x-4">
-            <button className="rounded-lg bg-gradient-to-r from-blue-500 to-purple-500 px-6 py-3 font-semibold text-white transition-transform hover:scale-105 hover:shadow-lg dark:from-blue-600 dark:to-purple-600">
+            <Link
+              to="projects"
+              smooth={true}
+              duration={500}
+              className="rounded-lg bg-gradient-to-r from-blue-500 to-purple-500 px-6 py-3 font-semibold text-white transition-transform hover:scale-105 hover:shadow-lg dark:from-blue-600 dark:to-purple-600 cursor-pointer"
+            >
               View Projects
-            </button>
-            <button className="rounded-lg border-2 border-blue-500 px-6 py-3 font-semibold text-blue-500 transition-all hover:bg-blue-500 hover:text-white dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-400">
+            </Link>
+            <Link
+              to="contact"
+              smooth={true}
+              duration={500}
+              className="rounded-lg border-2 border-blue-500 px-6 py-3 font-semibold text-blue-500 transition-all duration-300 hover:bg-blue-500 hover:text-white dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-400 cursor-pointer"
+            >
               Contact Me
-            </button>
+            </Link>
           </div>
         </motion.div>
 

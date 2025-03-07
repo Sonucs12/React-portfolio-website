@@ -27,34 +27,44 @@ const techIcons = {
   Bootstrap: SiBootstrap,
 };
 
+const techMetadata = {
+  HTML: { name: "HTML", icon: techIcons.HTML, color: "red" },
+  CSS: { name: "CSS", icon: techIcons.CSS, color: "cyan" },
+  JavaScript: {
+    name: "JavaScript",
+    icon: techIcons.JavaScript,
+    color: "yellow",
+  },
+  React: { name: "React", icon: techIcons.React, color: "cyan" },
+  Nodejs: { name: "Node.js", icon: techIcons.Nodejs, color: "green" },
+  MongoDB: { name: "MongoDB", icon: techIcons.MongoDB, color: "green" },
+  Firebase: { name: "Firebase", icon: techIcons.Firebase, color: "orange" },
+  Tailwind: {
+    name: "Tailwind CSS",
+    icon: techIcons.Tailwind,
+    color: "#38BDF8",
+  },
+  Bootstrap: { name: "Bootstrap", icon: techIcons.Bootstrap, color: "purple" },
+};
+
 const projects = [
   {
     projectName: "Personal Portfolio",
-    projectTitle:
-      "After learning React.js, I created this portfolio to showcase my projects and skills.",
+    projectTitle: "After learning React.js, I created this portfolio to showcase my projects and skills.",
     category: "React",
     projectImg: "src/assets/portfolio_react.png",
     codeLink: "https://github.com/user/webdev",
     viewLink: "https://webdev.com",
-    technologies: [
-      { name: "React", icon: techIcons.React, color: "cyan" },
-      { name: "Tailwind CSS", icon: techIcons.Tailwind, color: "#38BDF8" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.React, techMetadata.Tailwind, techMetadata.JavaScript],
   },
   {
     projectName: "To-Do App",
-    projectTitle:
-      "Used to manage daily tasks with features like add, delete, and mark as completed.",
+    projectTitle: "Used to manage daily tasks with features like add, delete, and mark as completed.",
     category: "Web Tools",
     projectImg: "src/assets/todo_app.png",
     codeLink: "https://github.com/user/todo-app",
     viewLink: "https://todo-app.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "BMI Calculator",
@@ -63,39 +73,25 @@ const projects = [
     projectImg: "src/assets/bmi_calculator.png",
     codeLink: "https://github.com/user/bmi-calculator",
     viewLink: "https://bmi-calculator.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
-    projectName: "Digital Caculator",
-    projectTitle:
-      "Have features of addition, subtraction, multiplication, division and roots",
+    projectName: "Digital Calculator",
+    projectTitle: "Has features of addition, subtraction, multiplication, division, and roots.",
     category: "Web Tools",
     projectImg: "src/assets/digital_calculator.png",
     codeLink: "https://github.com/user/reactproject",
     viewLink: "https://reactproject.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "Tic-Tac-Toe Game",
-    projectTitle:
-      "Play with two players, includes score tracking and a coin toss feature.",
+    projectTitle: "Play with two players, includes score tracking and a coin toss feature.",
     category: "Games",
     projectImg: "src/assets/tic_tac_toe.png",
     codeLink: "https://github.com/user/tic-tac-toe",
     viewLink: "https://tic-tac-toe.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "Fake Instagram Post Creator",
@@ -104,11 +100,7 @@ const projects = [
     projectImg: "src/assets/fake_instagram_post.png",
     codeLink: "https://github.com/user/fake-instagram",
     viewLink: "https://fake-instagram.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "ATS Resume Maker",
@@ -117,11 +109,7 @@ const projects = [
     projectImg: "src/assets/ats_resume_maker.png",
     codeLink: "https://github.com/user/ats-resume",
     viewLink: "https://ats-resume.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "Quiz App",
@@ -130,58 +118,38 @@ const projects = [
     projectImg: "src/assets/quiz-app.png",
     codeLink: "https://github.com/user/quiz-app",
     viewLink: "https://quiz-app.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-      { name: "Bootstrap", icon: techIcons.Bootstrap, color: "purple" },
-      { name: "Firebase", icon: techIcons.Firebase, color: "orange" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript, techMetadata.Bootstrap, techMetadata.Firebase],
   },
   {
     projectName: "Rock Paper Scissors",
-    projectTitle:
-      "Play against the computer with a score-tracking system and sound effects.",
+    projectTitle: "Play against the computer with a score-tracking system and sound effects.",
     category: "Games",
     projectImg: "src/assets/rock_paper_scissors.png",
     codeLink: "https://github.com/user/rock-paper-scissors",
     viewLink: "https://rock-paper-scissors.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "HomiRep",
-    projectTitle:
-      "UI for home repair services like plumbing, electrician, carpenter, etc.",
+    projectTitle: "UI for home repair services like plumbing, electrician, carpenter, etc.",
     category: "UI & Web Design",
     projectImg: "src/assets/homerepair.png",
     codeLink: "https://github.com/user/homirep",
     viewLink: "https://homirep.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript],
   },
   {
     projectName: "Personal Portfolio",
-    projectTitle:
-      "After learning HTML, CSS, and JavaScript, I created this portfolio to showcase my projects.",
+    projectTitle: "After learning HTML, CSS, and JavaScript, I created this portfolio.",
     category: "UI & Web Design",
     projectImg: "src/assets/portfolio_html.png",
     codeLink: "https://github.com/user/html-css-portfolio",
     viewLink: "https://html-css-portfolio.com",
-    technologies: [
-      { name: "HTML", icon: techIcons.HTML, color: "red" },
-      { name: "CSS", icon: techIcons.CSS, color: "white" },
-      { name: "JavaScript", icon: techIcons.JavaScript, color: "yellow" },
-      { name: "Firebase", icon: techIcons.Firebase, color: "orange" },
-    ],
+    technologies: [techMetadata.HTML, techMetadata.CSS, techMetadata.JavaScript, techMetadata.Firebase],
   },
+  
 ];
+
 
 const categories = ["All", "React", "Web Tools", "Games", "UI & Web Design"];
 
@@ -210,11 +178,11 @@ function Projects({ heading }) {
       <SectionHeader heading={heading} />
 
       <div className="flex justify-center items-center w-full px-2 sm:px-0">
-        <div className=" flex flex-nowrap md:flex-wrap overflow-x-auto my-5 border-2 border-indigo-500/50 rounded-4xl max-w-[90vw] bg-gray-100 dark:bg-gray-900 gap-2 md:gap-3 p-2 md:p-4 text-xs md:text-sm shadow-inner dark:shadow-gray-900/20">
+        <div className="category-cont flex flex-nowrap md:flex-wrap overflow-x-auto my-5 border-2 border-indigo-500/50 rounded-4xl max-w-[90vw] bg-gray-100 dark:bg-gray-900 gap-2 md:gap-3 p-2 md:p-4 text-xs md:text-sm shadow-inner dark:shadow-gray-900/20">
           {categories.map((category, index) => (
             <button
               key={index}
-              className={`cursor-pointer whitespace-nowrap min-w-[50px] md:min-w-[80px] ${
+              className={`cursor-pointer whitespace-nowrap ${
                 selectedCategory === category
                   ? "bg-indigo-700 text-white shadow-md"
                   : "bg-gray-300 dark:bg-gray-700 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-600"
