@@ -47,19 +47,20 @@ const SocialIcon = ({ Icon, href, bgColor, rotation, isInView }) => (
     href={href}
     target="_blank"
     rel="noopener noreferrer"
-    className="absolute w-12 h-12 md:w-14 md:h-14 flex items-center justify-center rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+    className="absolute text-[20px] p-3 flex items-center justify-center rounded-full shadow-lg transition-all duration-300 hover:scale-110"
     style={{ backgroundColor: bgColor }}
     initial={{
-      transform: `rotate(${rotation}deg) translateY(0px) rotate(-${rotation}deg)`,
+      rotate: 0,
+      translateY: 0,  
     }}
     animate={{
       transform: isInView
-        ? `rotate(${rotation}deg) translateY(-65px) rotate(-${rotation}deg)`
-        : `rotate(${rotation}deg) translateY(0px) rotate(-${rotation}deg)`,
+        ? `rotate(${rotation}deg) translateY(-60px) rotate(-${rotation}deg)`
+        : `rotate(0deg) translateY(0px) rotate(-${rotation}deg)`,
     }}
     transition={{ duration: 0.5, delay: rotation * 0.002 }}
   >
-    <Icon className="w-6 h-6 text-white" />
+    <Icon className="w-full h-full text-white" />
   </motion.a>
 );
 
@@ -74,7 +75,7 @@ const ContactInfo = () => {
           href="https://www.linkedin.com/in/sonu-kumar-15b6b3239/"
           target="_blank"
           rel="noopener noreferrer"
-          className=" w-14 h-14 md:w-14 md:h-14 flex items-center justify-center bg-[#0077B5] p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 z-20"
+          className=" text-[20px] p-3 flex items-center justify-center bg-[#0077B5]  rounded-full shadow-lg transition-all duration-300 hover:scale-110 z-20"
         >
           <FaLinkedin className="w-full h-full text-white" />
         </a>
