@@ -19,7 +19,7 @@ function HeroSection() {
     <section id="home" className="relative h-screen overflow-hidden">
       <div
         className="bg-gradient-to-r from-green-100 via-yellow-100 to-blue-900 dark:bg-gradient-to-r dark:from-gray-900 dark:via-black 
-         dark:to-blue-900 flex h-full w-full items-center pl-8"
+         dark:to-blue-900 flex h-full w-full items-center pl-8 t"
       >
         <motion.div
           className="z-10 flex-1 space-y-6 md:space-y-8"
@@ -53,7 +53,7 @@ function HeroSection() {
         </motion.div>
 
         <motion.div
-          className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] md:block bg-indigo-700 dark:bg-gradient-to-r from-gray-900 to-transparent"
+          className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] md:block bg-amber-500 dark:bg-gray-900"
           initial={{ scale: 0.9, y: 50, opacity: 0 }}
           whileInView={{ scale: 1, y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut" }}

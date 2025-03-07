@@ -30,7 +30,8 @@ const techIcons = {
 const projects = [
   {
     projectName: "Personal Portfolio",
-    projectTitle: "After learning React.js, I created this portfolio to showcase my projects and skills.",
+    projectTitle:
+      "After learning React.js, I created this portfolio to showcase my projects and skills.",
     category: "React",
     projectImg: "src/assets/portfolio_react.png",
     codeLink: "https://github.com/user/webdev",
@@ -43,7 +44,8 @@ const projects = [
   },
   {
     projectName: "To-Do App",
-    projectTitle: "Used to manage daily tasks with features like add, delete, and mark as completed.",
+    projectTitle:
+      "Used to manage daily tasks with features like add, delete, and mark as completed.",
     category: "Web Tools",
     projectImg: "src/assets/todo_app.png",
     codeLink: "https://github.com/user/todo-app",
@@ -69,7 +71,8 @@ const projects = [
   },
   {
     projectName: "Digital Caculator",
-    projectTitle: "Have features of addition, subtraction, multiplication, division and roots",
+    projectTitle:
+      "Have features of addition, subtraction, multiplication, division and roots",
     category: "Web Tools",
     projectImg: "src/assets/digital_calculator.png",
     codeLink: "https://github.com/user/reactproject",
@@ -82,7 +85,8 @@ const projects = [
   },
   {
     projectName: "Tic-Tac-Toe Game",
-    projectTitle: "Play with two players, includes score tracking and a coin toss feature.",
+    projectTitle:
+      "Play with two players, includes score tracking and a coin toss feature.",
     category: "Games",
     projectImg: "src/assets/tic_tac_toe.png",
     codeLink: "https://github.com/user/tic-tac-toe",
@@ -136,7 +140,8 @@ const projects = [
   },
   {
     projectName: "Rock Paper Scissors",
-    projectTitle: "Play against the computer with a score-tracking system and sound effects.",
+    projectTitle:
+      "Play against the computer with a score-tracking system and sound effects.",
     category: "Games",
     projectImg: "src/assets/rock_paper_scissors.png",
     codeLink: "https://github.com/user/rock-paper-scissors",
@@ -149,7 +154,8 @@ const projects = [
   },
   {
     projectName: "HomiRep",
-    projectTitle: "UI for home repair services like plumbing, electrician, carpenter, etc.",
+    projectTitle:
+      "UI for home repair services like plumbing, electrician, carpenter, etc.",
     category: "UI & Web Design",
     projectImg: "src/assets/homerepair.png",
     codeLink: "https://github.com/user/homirep",
@@ -162,7 +168,8 @@ const projects = [
   },
   {
     projectName: "Personal Portfolio",
-    projectTitle: "After learning HTML, CSS, and JavaScript, I created this portfolio to showcase my projects.",
+    projectTitle:
+      "After learning HTML, CSS, and JavaScript, I created this portfolio to showcase my projects.",
     category: "UI & Web Design",
     projectImg: "src/assets/portfolio_html.png",
     codeLink: "https://github.com/user/html-css-portfolio",
@@ -175,8 +182,6 @@ const projects = [
     ],
   },
 ];
-
-
 
 const categories = ["All", "React", "Web Tools", "Games", "UI & Web Design"];
 
@@ -200,12 +205,12 @@ function Projects({ heading }) {
   return (
     <section
       id="projects"
-      className="px-8 py-4 pb-10 transition-all duration-500 bg-gray-200 dark:bg-gray-900"
+      className="px-8 py-4 pb-10 transition-all duration-500 bg-gray-200 dark:bg-black"
     >
       <SectionHeader heading={heading} />
 
       <div className="flex justify-center items-center w-full px-2 sm:px-0">
-        <div className=" flex flex-nowrap md:flex-wrap overflow-x-auto my-5 border-2 border-indigo-500/50 rounded-4xl max-w-[90vw] bg-gray-100 dark:bg-gray-800 gap-2 md:gap-3 p-2 md:p-4 text-xs md:text-sm shadow-inner dark:shadow-gray-900/20">
+        <div className=" flex flex-nowrap md:flex-wrap overflow-x-auto my-5 border-2 border-indigo-500/50 rounded-4xl max-w-[90vw] bg-gray-100 dark:bg-gray-900 gap-2 md:gap-3 p-2 md:p-4 text-xs md:text-sm shadow-inner dark:shadow-gray-900/20">
           {categories.map((category, index) => (
             <button
               key={index}
@@ -226,30 +231,29 @@ function Projects({ heading }) {
       </div>
 
       <div className="pb-3 mt-2 flex flex-wrap justify-center gap-5">
-      <AnimatePresence mode="popLayout">
-  <motion.div
-    key={selectedCategory}
-    initial={{ opacity: 0 }}
-    animate={{ opacity: 1 }}
-    exit={{ opacity: 0 }}
-    transition={{ duration: 0.5 }}
-    className="flex flex-wrap justify-center gap-5"
-  >
-    {filteredProjects.slice(0, visibleCount).map((project, index) => (
-      <motion.div
-        key={project.projectName}
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.2 }}
-        transition={{ duration: 1, delay: 0.1 }} 
-        className="px-2"
-      >
-        <ProjectContainer project={project} />
-      </motion.div>
-    ))}
-  </motion.div>
-</AnimatePresence>
-
+        <AnimatePresence mode="popLayout">
+          <motion.div
+            key={selectedCategory}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.5 }}
+            className="flex flex-wrap justify-center gap-5"
+          >
+            {filteredProjects.slice(0, visibleCount).map((project, index) => (
+              <motion.div
+                key={project.projectName}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.2 }}
+                transition={{ duration: 1, delay: 0.1 }}
+                className="px-2"
+              >
+                <ProjectContainer project={project} />
+              </motion.div>
+            ))}
+          </motion.div>
+        </AnimatePresence>
       </div>
 
       {filteredProjects.length > 3 && (

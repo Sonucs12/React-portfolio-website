@@ -94,7 +94,7 @@ const router = createBrowserRouter([
 
 function App() {
   return (
-    <main className="transition-all duration-500 bg-gray-200 dark:bg-gray-900">
+    <main className="transition-all duration-500 bg-gray-200 dark:bg-black">
       <RouterProvider router={router} />
     </main>
   );
