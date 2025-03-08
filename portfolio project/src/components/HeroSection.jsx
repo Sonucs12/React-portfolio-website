@@ -64,7 +64,7 @@ function HeroSection() {
         </motion.div>
 
         <motion.div
-          className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] md:block bg-amber-500 dark:bg-gray-900"
+          className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] md:block bg-amber-500 dark:bg-gray-900 border-t-3 border-l-3 dark:border-indigo-700 border-white/70"
           initial={{ scale: 0.9, y: 50, opacity: 0 }}
           whileInView={{ scale: 1, y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut" }}

@@ -58,7 +58,7 @@ const SocialIcon = ({ Icon, href, bgColor, rotation, isInView }) => (
         ? `rotate(${rotation}deg) translateY(-55px) rotate(-${rotation}deg)`
         : `rotate(0deg) translateY(0px) rotate(-${rotation}deg)`,
     }}
-    transition={{ duration: 1, delay: rotation * 0.001 }}
+    transition={{ duration:0.5,ease: "easeOut" , delay: rotation * 0.001 }}
   >
     <Icon className="w-full h-full text-white" />
   </motion.a>
